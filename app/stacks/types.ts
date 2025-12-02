@@ -227,6 +227,10 @@ export type AccessibilityStackParamList = {
 	ThemeView: undefined;
 };
 
+export type WebViewParamList = {
+	url: string;
+};
+
 export type DisplayPrefStackParamList = {
 	DisplayPrefsView: undefined;
 };
@@ -237,6 +241,8 @@ export type DrawerParamList = {
 	SettingsStackNavigator: NavigatorScreenParams<SettingsStackParamList>;
 	AdminPanelStackNavigator: NavigatorScreenParams<AdminPanelStackParamList>;
 	AccessibilityStackNavigator: NavigatorScreenParams<AccessibilityStackParamList>;
+	FeedsWebView: WebViewParamList;
+	TermsWebView: WebViewParamList;
 };
 
 export type NewMessageStackParamList = {

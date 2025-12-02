@@ -90,6 +90,8 @@ import {
 import { isIOS } from '../lib/methods/helpers';
 import { type TNavigation } from './stackType';
 import AccessibilityAndAppearanceView from '../views/AccessibilityAndAppearanceView';
+import CustomWebView from '../views/WebView';
+import { FEED_URL, TERM_OF_SERVICE_URL } from '../views/WebView/constants';
 
 // ChatsStackNavigator
 const ChatsStack = createNativeStackNavigator<ChatsStackParamList & TNavigation>();
@@ -259,6 +261,8 @@ const DrawerNavigator = () => {
 			<Drawer.Screen name='SettingsStackNavigator' component={SettingsStackNavigator} />
 			<Drawer.Screen name='AdminPanelStackNavigator' component={AdminPanelStackNavigator} />
 			<Drawer.Screen name='AccessibilityStackNavigator' component={AccessibilityStackNavigator} />
+			<Drawer.Screen name='FeedsWebView' component={CustomWebView} initialParams={{ url: FEED_URL }} />
+			<Drawer.Screen name='TermsWebView' component={CustomWebView} initialParams={{ url: TERM_OF_SERVICE_URL }} />
 		</Drawer.Navigator>
 	);
 };

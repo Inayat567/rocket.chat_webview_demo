@@ -48,6 +48,20 @@ const Stacks = ({ currentScreen }: { currentScreen: string | null }) => {
 				backgroundColor={currentScreen === 'SettingsStackNavigator' ? colors.strokeLight : undefined}
 				testID='sidebar-settings'
 			/>
+			<List.Item
+				title={'Feeds'}
+				left={() => <List.Icon name='federation' />}
+				onPress={() => sidebarNavigate('FeedsWebView')}
+				backgroundColor={currentScreen === 'SettingsStackNavigator' ? colors.strokeLight : undefined}
+				testID='sidebar-feeds'
+			/>
+			<List.Item
+				title={'Term_Of_Services'}
+				left={() => <List.Icon name='share' />}
+				onPress={() => sidebarNavigate('TermsWebView')}
+				backgroundColor={currentScreen === 'SettingsStackNavigator' ? colors.strokeLight : undefined}
+				testID='sidebar-term-of-services'
+			/>
 			<List.Separator />
 		</>
 	);
